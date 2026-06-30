@@ -1,7 +1,11 @@
+import Navbar from "@/components/layout/navbar";
+import Hero from "@/components/sections/hero";
+
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#F8F6F2]">
-      <h1 className="text-black">Tailor Portfolio</h1>
+    <main className="bg-background text-text-primary">
+      <Navbar />
+      <Hero />
     </main>
   );
 }
