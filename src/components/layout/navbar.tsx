@@ -63,10 +63,9 @@ const Navbar = () => {
                         <motion.div
                             whileHover={{ scale: 1.05, y: 2 }}
                             whileTap={{ scale: 0.95 }}
-                            className="w-32 h-12 backdrop-blur-md text-white flex justify-center items-center rounded-b-2xl bg-black/90 border border-t-0 border-white/10 shadow-2xl gap-2 transition-colors group-hover:bg-black"
+                            className="lg:w-32 lg:h-12 w-16 h-8 backdrop-blur-md text-black flex justify-center items-center rounded-b-2xl bg-white/90 border border-t-0 border-white/10 shadow-2xl gap-2 transition-colors group-hover:bg-white"
                         >
-                            <Menu size={18} />
-                            <span className="text-xs uppercase tracking-widest font-medium">Menu</span>
+                            <Menu size={24} fontWeight={200} />
                         </motion.div>
                     </motion.div>
                 )}
@@ -80,7 +79,7 @@ const Navbar = () => {
                         initial="hidden"
                         animate="visible"
                         exit="exit"
-                        className="fixed inset-0 w-full h-screen bg-black/95 text-white z-50 flex flex-col items-center justify-center"
+                        className="fixed inset-0 w-full h-screen bg-black/85 text-white z-50 flex flex-col items-center justify-center backdrop-blur-sm"
                     >
                         <motion.div
                             variants={linkVariants}

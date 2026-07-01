@@ -4,6 +4,6 @@ const nextConfig: NextConfig = {
   /* config options here */
 };
 module.exports = {
-  allowedDevOrigins: ['192.168.213.251'],
+  allowedDevOrigins: ['192.168.152.251'],
 }
 export default nextConfig;

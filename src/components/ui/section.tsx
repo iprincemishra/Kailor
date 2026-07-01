@@ -14,7 +14,7 @@ const Section = ({ id,
     return (
         <section
             id={id}
-            className={clsx("py-20 md:py-28", className)}
+            className={clsx("py-10 md:py-20", className)}
         >
             {children}
         </section>
