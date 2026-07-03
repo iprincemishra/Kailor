@@ -8,6 +8,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { ReactLenis } from "lenis/react";
+import Divider from "@/components/ui/divider";
+import Services from "@/components/sections/services";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -92,6 +94,10 @@ export default function Home() {
           <div className="mine-container scale-[0.8] origin-bottom will-change-transform">
             <About />
           </div>
+        </section>
+        <section>
+          <Divider />
+          <Services />
         </section>
       </main>
     </>
