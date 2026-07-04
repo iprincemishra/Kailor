@@ -13,7 +13,7 @@ const wave3 =
 
 export default function Divider() {
     return (
-        <div className="relative h-20 overflow-hidden bg-neutral-800 -my-1">
+        <div className="relative h-20 overflow-hidden bg-neutral-800 ">
             <svg
                 viewBox="0 0 600 100"
                 preserveAspectRatio="none"
@@ -28,7 +28,7 @@ export default function Divider() {
                         ease: "easeInOut",
                         repeat: Infinity,
                     }}
-                    fill="#000004"
+                    fill="#000000"
                 />
             </svg>
         </div>

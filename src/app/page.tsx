@@ -8,7 +8,6 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { ReactLenis } from "lenis/react";
-import Divider from "@/components/ui/divider";
 import Services from "@/components/sections/services";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -19,7 +18,7 @@ export default function Home() {
 
   useEffect(() => {
     function update(time: number) {
-      lenisRef.current?.lenis?.raf(time * 1000);
+      lenisRef.current?.lenis?.raf(time * 200);
     }
 
     lenisRef.current?.lenis?.on("scroll", ScrollTrigger.update);
@@ -95,9 +94,11 @@ export default function Home() {
             <About />
           </div>
         </section>
-        <section>
-          <Divider />
+        <section id='services'>
           <Services />
+        </section>
+        <section id="contact">
+
         </section>
       </main>
     </>

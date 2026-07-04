@@ -54,7 +54,7 @@ export default function About() {
     return (
         <section
             id="about"
-            className="w-full min-h-screen overflow-x-hidden bg-neutral-800 px-4 py-6 text-neutral-100 sm:px-6 sm:py-16 md:px-12 lg:px-24 lg:py-10"
+            className="w-full h-full overflow-x-hidden bg-neutral-800 px-4 py-6 text-neutral-100 sm:px-6 sm:py-16 md:px-12 lg:px-24 lg:py-8"
         >
             <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 md:gap-12 lg:grid-cols-12 lg:gap-20">
                 <motion.div
@@ -140,7 +140,7 @@ export default function About() {
                     </motion.div>
                 </motion.div>
 
-                <div className="order-1 flex w-full justify-center lg:order-2 lg:col-span-5 lg:justify-end">
+                <div className="order-1 lg:flex w-full justify-center lg:order-2 lg:col-span-5 lg:justify-end hidden ">
                     <motion.div
                         variants={imageVariants}
                         initial="hidden"
