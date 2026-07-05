@@ -11,13 +11,14 @@ const wave2 =
 const wave3 =
     "M0,35 C100,60 200,10 300,35 C400,60 500,10 600,35 L600,100 L0,100 Z";
 
-export default function Divider() {
+export default function Divider({ mainColor, fillColor }: { mainColor: string, fillColor: string }) {
+
     return (
-        <div className="relative h-20 overflow-hidden bg-neutral-800 ">
+        <div className={`relative h-18 overflow-hidden `} style={{ backgroundColor: mainColor }}>
             <svg
                 viewBox="0 0 600 100"
                 preserveAspectRatio="none"
-                className="absolute -bottom-2 left-0 h-14 w-full "
+                className="absolute -bottom-2 left-0 h-16 w-full "
                 xmlns="http://www.w3.org/2000/svg"
             >
                 <motion.path
@@ -28,7 +29,7 @@ export default function Divider() {
                         ease: "easeInOut",
                         repeat: Infinity,
                     }}
-                    fill="#000000"
+                    fill={fillColor}
                 />
             </svg>
         </div>

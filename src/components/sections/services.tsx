@@ -4,7 +4,6 @@ import { SERVICES } from "@/constants/services"
 import { motion } from "framer-motion"
 import Divider from "../ui/divider"
 import { ArrowUpRight } from "lucide-react";
-import Link from "next/link";
 
 const Services = () => {
 
@@ -24,7 +23,7 @@ const Services = () => {
 
     return (
         <section className='min-h-screen bg-black '>
-            <Divider />
+            <Divider mainColor="#262626" fillColor="#000" />
             <div className="flex items-center py-10 flex-col">
                 <h1 className="text-white/90 text-6xl font-heading flex items-center gap-10">
                     <div className="w-10 h-0.5 lg:w-20 bg-white rounded-xl lg:mt-4" />
@@ -65,7 +64,6 @@ const Services = () => {
                                     <motion.button
                                         whileHover={{ x: 4 }}
                                         whileTap={{ scale: 0.98 }}
-                                        id="contact"
                                         className="mt-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white px-5 py-3 text-sm font-medium text-black transition-colors duration-300 hover:bg-neutral-200 cursor-pointer"
                                     >
                                         Get in touch
@@ -105,9 +103,7 @@ const Services = () => {
                     );
                 })}
             </div>
-            <div className="rotate-180">
-                <Divider />
-            </div>
+            <Divider mainColor="#000" fillColor="#262626" />
         </section>
     )
 }

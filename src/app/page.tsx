@@ -9,6 +9,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { ReactLenis } from "lenis/react";
 import Services from "@/components/sections/services";
+import Gallery from "@/components/sections/gallery";
+import Contact from "@/components/sections/contact";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -89,16 +91,19 @@ export default function Home() {
             <Hero />
           </div>
         </section>
-        <section className="scroll-rotate-section relative overflow-visible">
+        <section id="about" className="scroll-rotate-section relative overflow-visible">
           <div className="mine-container scale-[0.8] origin-bottom will-change-transform">
             <About />
           </div>
         </section>
-        <section id='services'>
+        <section id="services">
           <Services />
         </section>
+        <section id="gallery">
+          <Gallery />
+        </section>
         <section id="contact">
-
+          <Contact />
         </section>
       </main>
     </>

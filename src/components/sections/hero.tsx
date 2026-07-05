@@ -46,8 +46,7 @@ export default function Hero() {
     }
 
     return (
-        <Section
-            id="home"
+        <section
             className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 lg:px-16 bg-neutral-950 text-white "
         >
             <div className="absolute top-0 right-0  h-125 w-125 rounded-full bg-amber-500/5 blur-[120px]" />
@@ -152,6 +151,6 @@ export default function Hero() {
                     </motion.div>
                 </motion.div>
             </motion.div>
-        </Section >
+        </section >
     )
 }
