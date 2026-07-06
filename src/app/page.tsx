@@ -11,6 +11,7 @@ import { ReactLenis } from "lenis/react";
 import Services from "@/components/sections/services";
 import Gallery from "@/components/sections/gallery";
 import Contact from "@/components/sections/contact";
+import Footer from "@/components/layout/footer";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -106,6 +107,7 @@ export default function Home() {
           <Contact />
         </section>
       </main>
+      <Footer />
     </>
   );
 }

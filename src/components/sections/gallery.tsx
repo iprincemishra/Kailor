@@ -40,7 +40,7 @@ const Gallery = () => {
                 </div>
             </div >
 
-            <Divider mainColor="#262626" fillColor="#fff" />
+            <Divider mainColor="#262626" fillColor="#0a0a0a" />
         </section >
     )
 }
