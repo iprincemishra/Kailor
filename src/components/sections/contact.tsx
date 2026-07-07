@@ -3,6 +3,7 @@
 import { useGSAP } from "@gsap/react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
+import { XIcon } from "lucide-react"
 import { useRef, useEffect, useState } from "react"
 
 gsap.registerPlugin(ScrollTrigger)
@@ -83,70 +84,15 @@ const Contact = () => {
                             Every bespoke piece begins with a conversation. Visit the studio or share your requirements for custom suits, designer blouses, and wedding ensembles.
                         </p>
 
-                        <div className="pt-4 space-y-1">
-                            <span className="block text-xs font-mono text-neutral-500 uppercase tracking-widest">The Atelier Email</span>
-                            <a href="mailto:appointments@tailorstudio.com" className="inline-block text-xl md:text-2xl font-light text-white hover:text-neutral-400 transition-colors duration-300 border-b border-neutral-800 pb-1">
-                                @gmail.com
-                            </a>
-                        </div>
                     </div>
 
                     {/* RIGHT COLUMN */}
                     <div className="lg:col-span-6 w-full flex justify-end">
                         <div className="w-full max-w-xl p-8 md:p-10 rounded-sm bg-neutral-900/30 border border-white/5 backdrop-blur-md">
-                            <span className="block text-xs font-mono text-neutral-500 uppercase tracking-widest mb-6">/ Request An Appointment</span>
+                            <span className="block text-xs font-mono text-neutral-500 uppercase tracking-widest mb-6">/ Get in touch</span>
 
-                            <form onSubmit={(e) => e.preventDefault()} className="space-y-6">
-                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                                    <div className="space-y-2">
-                                        <input
-                                            type="text"
-                                            placeholder="Your Name"
-                                            className="w-full px-0 py-3 bg-transparent border-b border-neutral-800 focus:outline-none focus:border-white text-white transition-colors text-sm font-light"
-                                        />
-                                    </div>
-                                    <div className="space-y-2">
-                                        <input
-                                            type="email"
-                                            placeholder="Email Address"
-                                            className="w-full px-0 py-3 bg-transparent border-b border-neutral-800 focus:outline-none focus:border-white text-white transition-colors text-sm font-light"
-                                        />
-                                    </div>
-                                </div>
-
-                                <div>
-                                    <select
-                                        className="w-full px-0 py-3 bg-transparent border-b border-neutral-800 focus:outline-none focus:border-white text-neutral-400 focus:text-white transition-colors text-sm font-light appearance-none cursor-pointer"
-                                        defaultValue=""
-                                    >
-                                        <option value="" disabled hidden>Select Garment Focus</option>
-                                        <option value="blouse" className="bg-neutral-900 text-white">Designer Blouse Customization</option>
-                                        <option value="suit" className="bg-neutral-900 text-white">Ladies' Custom Suit / Coordinates</option>
-                                        <option value="ethnic" className="bg-neutral-900 text-white">Bespoke Lehenga / Festive Wear</option>
-                                        <option value="other" className="bg-neutral-900 text-white">Other Custom Dressmaking</option>
-                                    </select>
-                                </div>
-
-                                <div>
-                                    <textarea
-                                        rows={4}
-                                        placeholder="Describe your design choices, fabric preferences, or dynamic measurements..."
-                                        className="w-full px-0 py-3 bg-transparent border-b border-neutral-800 focus:outline-none focus:border-white text-white transition-colors text-sm font-light resize-none h-24"
-                                    ></textarea>
-                                </div>
-
-                                <div className="pt-4">
-                                    <button
-                                        type="submit"
-                                        className="w-full py-4 font-medium rounded-full bg-white text-black text-xs uppercase tracking-widest hover:bg-neutral-200 active:scale-[0.99] transition-all cursor-pointer"
-                                    >
-                                        Submit Atelier Request
-                                    </button>
-                                </div>
-                            </form>
                         </div>
                     </div>
-
                 </div>
             </section>
         </main>
