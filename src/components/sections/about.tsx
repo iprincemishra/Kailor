@@ -53,7 +53,7 @@ export default function About() {
 
     return (
         <section
-            className="w-full h-full overflow-x-hidden bg-neutral-800 px-4 py-6 text-neutral-100 sm:px-6 sm:py-16 md:px-12 lg:px-24 lg:py-8"
+            className="w-full min-h-screen overflow-x-hidden bg-[#161614] px-4 py-6 text-primary sm:px-6 sm:py-16 md:px-12 lg:px-24 lg:py-8 flex"
         >
             <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 md:gap-12 lg:grid-cols-12 lg:gap-20">
                 <motion.div

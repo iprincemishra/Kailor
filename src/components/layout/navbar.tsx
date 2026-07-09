@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react"
 import Link from "next/link"
 import { useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
+import Image from "next/image"
 
 const Navbar = () => {
     const [active, setActive] = useState(false)
@@ -93,7 +94,7 @@ const Navbar = () => {
                             {/* LOGO */}
                             <motion.div variants={linkVariants}>
                                 <Link href="#home" onClick={toggleMenu} className="font-heading text-6xl md:text-7xl tracking-wide block hover:opacity-80 transition-opacity">
-                                    Tailor
+                                    Kailor
                                 </Link>
                             </motion.div>
 

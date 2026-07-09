@@ -1,0 +1,23 @@
+<svg width="300" height="100" viewBox="0 0 300 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define styles for the logo elements -->
+  <style>
+    .k-letter { fill: #FFF; } /* Dark charcoal for the text */
+    .thread-needle { stroke: #555555; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    .logo-font { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 600; font-size: 50px; letter-spacing: 0.1em; }
+  </style>
+
+  <!-- Group containing the icon and text -->
+  <g id="kailor-logo" transform="translate(0, 0)">
+    
+    
+
+  
+
+    <!-- Main brand name text: KAILOR -->
+    <text x="10" y="65" class="k-letter logo-font">KAILOR</text>
+
+    <!-- Subtitle (Optional but adds context) -->
+    <text x="40" y="85" fill="#EEEEEE" font-family="Arial" font-size="20" letter-spacing="0.15em">BESPOKE TAILORING</text>
+
+  </g>
+</svg>

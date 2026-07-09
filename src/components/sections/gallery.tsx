@@ -7,11 +7,11 @@ import Divider from "../ui/divider"
 const Gallery = () => {
     return (
         <section >
-            <div className='bg-neutral-800 min-h-fit px-16 pb-5'>
+            <div className='bg-[#161614] min-h-fit px-16 pb-5'>
                 <div className="py-12 pt-8 flex items-center gap-5" >
-                    <h1 className="font-heading text-6xl text-white">Gallery</h1>
-                    <div className="hidden lg:block h-0.5 w-3xl bg-white/50 mt-3" />
-                    <h1 className="font-body text-4xl hidden lg:block text-white/50 mt-2.5">.Flawless</h1>
+                    <h1 className="font-heading text-6xl text-[#D4AF37]">Gallery</h1>
+                    <div className="hidden lg:block h-0.5 w-3xl bg-[#d4af3738] mt-3" />
+                    <h1 className="font-body text-4xl hidden lg:block text-[#d4af3749] mt-2.5">.Flawless</h1>
                 </div >
                 <div className="columns-2 md:columns-3 lg:columns-3 gap-4 space-y-4">
                     {GALLERY.map((image, index) => (
@@ -40,7 +40,7 @@ const Gallery = () => {
                 </div>
             </div >
 
-            <Divider mainColor="#262626" fillColor="#0a0a0a" />
+            <Divider mainColor="#161614" fillColor="#0a0a0a" />
         </section >
     )
 }

@@ -13,8 +13,8 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "Tailor Portfolio",
-  description: "Modern tailor portfolio website.",
+  title: "Kailor",
+  description: "Modern Kailor portfolio website.",
 };
 
 export default function RootLayout({

@@ -1,10 +1,12 @@
 "use client"
 
+import { contactOptions } from "@/constants/contactOptions"
 import { useGSAP } from "@gsap/react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import { XIcon } from "lucide-react"
+import { motion } from "framer-motion"
 import { useRef, useEffect, useState } from "react"
+import { ArrowUpRight } from "lucide-react"
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -86,11 +88,49 @@ const Contact = () => {
 
                     </div>
 
-                    {/* RIGHT COLUMN */}
+                    {/* Right col */}
                     <div className="lg:col-span-6 w-full flex justify-end">
-                        <div className="w-full max-w-xl p-8 md:p-10 rounded-sm bg-neutral-900/30 border border-white/5 backdrop-blur-md">
-                            <span className="block text-xs font-mono text-neutral-500 uppercase tracking-widest mb-6">/ Get in touch</span>
+                        <div className="w-full max-w-xl p-8 md:p-10 rounded-sm bg-[#161614]/40 border border-white/5 backdrop-blur-md">
+                            <span className="block text-xs font-mono text-[#8C8A85] uppercase tracking-widest mb-6">
+                                / Get in touch
+                            </span>
+                            <div className="space-y-4">
+                                {contactOptions.map((option, index) => (
+                                    <motion.a
+                                        key={index}
+                                        href={option.link}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="flex items-center justify-between p-4 rounded-sm border border-white/5 bg-[#0D0D0C]/30 cursor-pointer group"
+                                        whileHover={{
+                                            scale: 1.01,
+                                            borderColor: 'rgba(212, 175, 55, 0.3)',
+                                            backgroundColor: 'rgba(22, 22, 20, 0.6)'
+                                        }}
+                                        transition={{ duration: 0.2, ease: 'easeOut' }}
+                                    >
+                                        <div>
+                                            <p className="text-sm font-mono text-[#8C8A85] group-hover:text-[#D4AF37] transition-colors duration-200">
+                                                {option.name}
+                                            </p>
+                                            <p className="text-base text-[#F5F5F3] mt-0.5">
+                                                {option.detail}
+                                            </p>
+                                        </div>
 
+                                        <motion.div
+                                            className="text-[#8C8A85] group-hover:text-[#D4AF37] transition-colors duration-200"
+                                            variants={{
+                                                initial: { x: 0, y: 0 },
+                                                hover: { x: 3, y: -3 }
+                                            }}
+                                            whileHover="hover"
+                                        >
+                                            <ArrowUpRight size={18} strokeWidth={1.5} />
+                                        </motion.div>
+                                    </motion.a>
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>

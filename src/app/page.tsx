@@ -21,7 +21,7 @@ export default function Home() {
 
   useEffect(() => {
     function update(time: number) {
-      lenisRef.current?.lenis?.raf(time * 200);
+      lenisRef.current?.lenis?.raf(time * 300);
     }
 
     lenisRef.current?.lenis?.on("scroll", ScrollTrigger.update);

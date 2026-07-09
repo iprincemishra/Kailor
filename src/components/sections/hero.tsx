@@ -1,6 +1,4 @@
 "use client"
-
-import Section from "../ui/section";
 import { motion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
 
@@ -47,7 +45,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 lg:px-16 bg-neutral-950 text-white "
+            className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 lg:px-16 bg-[#0D0D0C] text-[#F5F5F3] "
         >
             <div className="absolute top-0 right-0  h-125 w-125 rounded-full bg-amber-500/5 blur-[120px]" />
             <motion.div
@@ -60,14 +58,14 @@ export default function Hero() {
                 <div className="lg:col-span-7 flex flex-col justify-center">
                     <motion.span
                         variants={fadeUpVariants}
-                        className="inline-flex self-start rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs lg:text-sm text-neutral-400 backdrop-blur-md shadow-sm"
+                        className="inline-flex self-start rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs lg:text-sm text-[#8C8A85] backdrop-blur-md shadow-sm"
                     >
                         🪡 Bespoke Ladies' Stitching & Tailoring
                     </motion.span>
 
                     <motion.h1
                         variants={fadeUpVariants}
-                        className="mt-6 font-heading text-5xl font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-7xl bg-clip-text text-transparent bg-linear-to-b from-white via-white to-neutral-400"
+                        className="mt-6 font-heading text-5xl font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-7xl bg-clip-text pb-5 text-transparent bg-linear-to-b from-white via-white to-[#fa00e549]"
                     >
                         Flawless Fits.
                         <br />
@@ -76,7 +74,7 @@ export default function Hero() {
 
                     <motion.p
                         variants={fadeUpVariants}
-                        className="mt-6 max-w-xl text-sm lg:text-lg lg:leading-8 leading-5.5 text-neutral-400"
+                        className="mt-6 max-w-xl text-sm lg:text-lg lg:leading-8 leading-5.5 text-[#8C8A85]"
                     >
                         Specialized custom dressmaking services for women. From intricate designer blouses
                         and perfectly contoured boutique suits to custom ethnic wear tailored flawlessly
@@ -89,39 +87,36 @@ export default function Hero() {
                         className="mt-6 flex flex-wrap gap-2 font-mono text-neutral-400"
                     >
                         <span className="bg-white/5 border text-xs lg:text-sm border-white/10 px-3 py-1 rounded-full">Designer Blouses</span>
-                        <span className="bg-white/5 border text-xs lg:text-sm border-white/10 px-3 py-1 rounded-full">Anarkalis & Salwar Suits</span>
-                        <span className="bg-white/5 border text-xs lg:text-sm border-white/10 px-3 py-1 rounded-full">Custom Lehengas</span>
+                        <span className="bg-white/5 border text-xs lg:text-sm border-white/10 px-3 py-1 rounded-full">Kurti & Plazo</span>
+                        <span className="bg-white/5 border text-xs lg:text-sm border-white/10 px-3 py-1 rounded-full">Custom Dress</span>
                     </motion.div>
 
                     <motion.div
                         variants={fadeUpVariants}
                         className="mt-10 flex flex-wrap gap-4"
                     >
-                        <motion.button
-                            whileHover={{ scale: 1.03, y: -2 }}
-                            whileTap={{ scale: 0.98 }}
-                            className="group cursor-pointer flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-black font-medium shadow-md transition-shadow hover:shadow-xl"
+                        <a
+                            href="https://wa.me/919592708533"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-block"
                         >
-                            Book Styling Consultation
-                            <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                        </motion.button>
-
-                        <motion.button
-                            whileHover={{ scale: 1.03, y: -2 }}
-                            whileTap={{ scale: 0.98 }}
-                            className="cursor-pointer rounded-full border border-white/10 bg-white/5 px-7 py-3.5 font-medium backdrop-blur-sm transition-colors hover:bg-white/10"
-                        >
-                            Explore Design Portfolio
-                        </motion.button>
+                            <motion.button
+                                whileHover={{ scale: 1.03, y: -2 }}
+                                whileTap={{ scale: 0.98 }}
+                                className="group cursor-pointer flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-black font-medium shadow-md transition-shadow hover:shadow-xl"
+                            >
+                                Book Styling Consultation
+                                <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                            </motion.button>
+                        </a>
                     </motion.div>
                 </div>
 
-                {/* RIGHT COLUMN: Custom design process images */}
                 <motion.div
                     variants={visualVariants}
                     className="lg:col-span-5 relative hidden lg:flex items-center justify-center h-137.5"
                 >
-                    {/* Main image showing custom design work */}
                     <div className="relative w-full h-120 rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-neutral-900 group">
                         <img
                             src="https://plus.unsplash.com/premium_photo-1661963606252-c66607e5a12f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
@@ -133,7 +128,7 @@ export default function Hero() {
                                 <p className="text-xs text-neutral-400 uppercase tracking-widest">Boutique Service</p>
                                 <p className="text-sm font-medium mt-0.5">Custom Measurements Setup</p>
                             </div>
-                            <span className="text-xs font-mono border border-white/20 px-2 py-1 rounded text-amber-400">Premium Fit</span>
+                            <span className="text-xs font-mono border border-white/20 px-2 py-1 rounded text-[#D4AF37]">Premium Fit</span>
                         </div>
                     </div>
 

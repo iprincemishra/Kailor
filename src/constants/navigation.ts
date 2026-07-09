@@ -6,7 +6,7 @@ export interface NavItem {
 export const NAVIGATION: NavItem[] = [
     {
         label: "Home",
-        href: "#home",
+        href: "#",
     },
     {
         label: "About",

@@ -23,14 +23,13 @@ const Services = () => {
 
     return (
         <section className='min-h-screen bg-black '>
-            <Divider mainColor="#262626" fillColor="#000" />
-            <div className="flex items-center py-10 flex-col">
-                <h1 className="text-white/90 text-6xl font-heading flex items-center gap-10">
-                    <div className="w-10 h-0.5 lg:w-20 bg-white rounded-xl lg:mt-4" />
+            <Divider mainColor="#161614" fillColor="#000" />
+            <div className="flex items-center py-10 flex-col  lg:pt-10">
+                <h1 className="text-[#D4AF37] text-6xl font-heading flex items-center gap-10">
+                    <div className="w-10 h-0.5 lg:w-20 bg-[#D4AF37] rounded-xl lg:mt-4" />
                     Services
-                    <div className="w-10 h-0.5 bg-white rounded-xl lg:mt-4" />
+                    <div className="w-10 h-0.5 lg:w-20 bg-[#D4AF37] rounded-xl lg:mt-4" />
                 </h1>
-                <p className="text-neutral-500 text-center ">A collection of projects that showcase my skills in web development</p>
             </div>
             <div className="mx-auto flex max-w-7xl flex-col gap-6 pb-10 px-8">
                 {SERVICES.map((service, index) => {
@@ -51,7 +50,7 @@ const Services = () => {
                                 {/* Left */}
                                 <div className="relative z-10 flex flex-col">
                                     <div className="mb-5 flex items-center gap-3">
-                                        <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.22em] text-neutral-400">
+                                        <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.22em] text-[#D4AF37]">
                                             Service
                                         </span>
                                     </div>
@@ -61,14 +60,20 @@ const Services = () => {
                                     <p className="mt-4 max-w-xl text-sm leading-6 text-neutral-400 sm:text-base sm:leading-7">
                                         {service.description}
                                     </p>
-                                    <motion.button
-                                        whileHover={{ x: 4 }}
-                                        whileTap={{ scale: 0.98 }}
-                                        className="mt-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white px-5 py-3 text-sm font-medium text-black transition-colors duration-300 hover:bg-neutral-200 cursor-pointer"
+                                    <a
+                                        href="https://wa.me/919592708533"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                     >
-                                        Get in touch
-                                        <ArrowUpRight size={16} />
-                                    </motion.button>
+                                        <motion.button
+                                            whileHover={{ x: 4 }}
+                                            whileTap={{ scale: 0.98 }}
+                                            className="mt-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white px-5 py-3 text-sm font-medium text-black transition-colors duration-300 hover:bg-neutral-200 cursor-pointer"
+                                        >
+                                            Get in touch
+                                            <ArrowUpRight size={16} />
+                                        </motion.button>
+                                    </a>
                                 </div>
 
                                 {/* Right */}
@@ -93,9 +98,16 @@ const Services = () => {
                                                 Crafted with precision
                                             </p>
                                         </div>
-                                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-black">
-                                            <ArrowUpRight size={16} />
-                                        </div>
+                                        <a
+                                            href="https://wa.me/919592708533"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                            className="inline-block"
+                                        >
+                                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-black">
+                                                <ArrowUpRight size={16} />
+                                            </div>
+                                        </a>
                                     </div>
                                 </motion.div>
                             </div>
@@ -103,7 +115,7 @@ const Services = () => {
                     );
                 })}
             </div>
-            <Divider mainColor="#000" fillColor="#262626" />
+            <Divider mainColor="#000" fillColor="#161614" />
         </section>
     )
 }
