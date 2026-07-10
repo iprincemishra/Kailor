@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 export default function About() {
     const textContainerVariants = {
@@ -147,8 +148,10 @@ export default function About() {
                         viewport={{ once: true, margin: "-80px" }}
                         className="relative aspect-3/4 w-full max-w-70 overflow-hidden rounded-sm border border-neutral-700 bg-neutral-900 sm:max-w-85 md:max-w-100 lg:max-w-md"
                     >
-                        <img
-                            src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1200&auto=format&fit=crop"
+                        <Image
+                            fill
+                            src="/img/midi-dress.jpg"
+                            sizes="(max-w-4xl) 100vw, 800px"
                             alt="The artisan workspace and hand-measured fabrics"
                             className="h-full w-full object-cover opacity-60 contrast-125 transition-transform duration-1000 hover:scale-[1.02]"
                         />

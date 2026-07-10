@@ -28,6 +28,7 @@ const Contact = () => {
             gsap.to(marqueeRef.current, {
                 x: "-50%",
                 ease: "none",
+                fontSize: 500,
                 scrollTrigger: {
                     trigger: pinSectionRef.current,
                     start: "top top",

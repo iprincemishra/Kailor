@@ -12,7 +12,7 @@ export const SERVICES = [
         description:
             "Elegant custom-stitched kurtis and plazo sets tailored to your measurements.",
         imageUrl:
-            "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+            "/img/kurti-plazo.jpg",
     },
     {
         id: 2,
@@ -20,7 +20,7 @@ export const SERVICES = [
         description:
             "Traditional and modern suit designs crafted with precision and comfort.",
         imageUrl:
-            "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+            "/img/suit-salwar.jpg",
     },
     {
         id: 3,
@@ -28,23 +28,23 @@ export const SERVICES = [
         description:
             "Boutique-style blouse stitching with custom neck and sleeve designs.",
         imageUrl:
-            "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+            "/img/designer-blouse.jpg",
     },
     {
         id: 4,
-        title: "Hair Bows",
+        title: "Midi Dress",
         description:
-            "Beautiful handcrafted fabric bows for kids and fashion accessories.",
+            "Beautiful Midi Dress for Women.",
         imageUrl:
-            "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+            "/img/midi-dress.jpg",
     },
     {
         id: 5,
-        title: "Patiala Salwar",
+        title: "Patiala Suit & Salwar",
         description:
             "Classic Patiala stitching with graceful pleats and premium finishing.",
         imageUrl:
-            "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80",
+            "/img/patiala-suit-salwar.jpg",
     },
     {
         id: 6,
@@ -52,6 +52,6 @@ export const SERVICES = [
         description:
             "Short, long, or fully customized designs stitched exactly as you imagine.",
         imageUrl:
-            "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80",
+            "/img/custom.jpg",
     },
 ];

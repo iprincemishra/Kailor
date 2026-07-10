@@ -1,6 +1,7 @@
 "use client"
 import { motion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
+import Image from "next/image"
 
 export default function Hero() {
 
@@ -81,7 +82,6 @@ export default function Hero() {
                         to your unique measurements.
                     </motion.p>
 
-                    {/* Quick highlight tags for clear services explanation */}
                     <motion.div
                         variants={fadeUpVariants}
                         className="mt-6 flex flex-wrap gap-2 font-mono text-neutral-400"
@@ -118,12 +118,15 @@ export default function Hero() {
                     className="lg:col-span-5 relative hidden lg:flex items-center justify-center h-137.5"
                 >
                     <div className="relative w-full h-120 rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-neutral-900 group">
-                        <img
-                            src="https://plus.unsplash.com/premium_photo-1661963606252-c66607e5a12f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        <Image
+                            src="/img/main.jpg"
+                            sizes="(max-w-4xl) 100vw, 800px"
+                            loading="eager"
+                            fill
                             alt="Custom women's tailoring design process"
-                            className="w-full h-full object-cover opacity-75 transition-transform duration-700 group-hover:scale-105"
+                            className="object-cover opacity-75 transition-transform duration-700 group-hover:scale-105"
                         />
-                        <div className="absolute top-6 left-6 right-6 backdrop-blur-md bg-black/60 border border-white/10 p-4 rounded-xl flex justify-between items-center">
+                        <div className="absolute w-[75%] bottom-6 right-4 backdrop-blur-md bg-black/60 border border-white/10 p-4 rounded-xl flex justify-between items-center">
                             <div>
                                 <p className="text-xs text-neutral-400 uppercase tracking-widest">Boutique Service</p>
                                 <p className="text-sm font-medium mt-0.5">Custom Measurements Setup</p>
@@ -132,14 +135,15 @@ export default function Hero() {
                         </div>
                     </div>
 
-                    {/* Overlapping thumbnail showing close up stitching/details */}
                     <motion.div
                         animate={{ y: [0, -8, 0] }}
                         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                        className="absolute -bottom-4 -left-16   w-48 h-56 rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-neutral-900 hidden xl:block"
+                        className="absolute -bottom-4 -left-26   w-48 h-56 rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-neutral-900 hidden xl:block"
                     >
-                        <img
-                            src="https://plus.unsplash.com/premium_photo-1676751758731-6c0b1bdc57b0?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        <Image
+                            src="/img/blouse.jpg"
+                            fill
+                            sizes="(max-w-4xl) 100vw, 800px"
                             alt="Detailed embroidery and stitching on custom blouse"
                             className="w-full h-full object-cover opacity-90"
                         />
