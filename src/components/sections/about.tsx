@@ -1,10 +1,11 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import Image from "next/image";
 
 export default function About() {
-    const textContainerVariants = {
+
+    const textContainerVariants: Variants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,
@@ -15,7 +16,7 @@ export default function About() {
         },
     };
 
-    const fadeUpVariants = {
+    const fadeUpVariants: Variants = {
         hidden: { opacity: 0, y: 15 },
         visible: {
             opacity: 1,
@@ -24,7 +25,7 @@ export default function About() {
         },
     };
 
-    const lineVariants = {
+    const lineVariants: Variants = {
         hidden: { scaleX: 0, transformOrigin: "left" },
         visible: {
             scaleX: 1,
@@ -32,7 +33,7 @@ export default function About() {
         },
     };
 
-    const imageVariants = {
+    const imageVariants: Variants = {
         hidden: { opacity: 0, scale: 0.97 },
         visible: {
             opacity: 1,
@@ -41,7 +42,7 @@ export default function About() {
         },
     };
 
-    const statsContainerVariants = {
+    const statsContainerVariants: Variants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,

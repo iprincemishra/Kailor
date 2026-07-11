@@ -4,7 +4,7 @@ import { NAVIGATION } from "@/constants/navigation"
 import { Menu, X } from "lucide-react"
 import Link from "next/link"
 import { useState } from "react"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion, AnimatePresence, Variants } from "framer-motion"
 import Image from "next/image"
 
 const Navbar = () => {
@@ -14,7 +14,7 @@ const Navbar = () => {
         setActive(!active)
     }
 
-    const menuVariants = {
+    const menuVariants: Variants = {
         hidden: {
             y: "-100%",
             opacity: 0
@@ -42,7 +42,7 @@ const Navbar = () => {
         }
     }
 
-    const linkVariants = {
+    const linkVariants: Variants = {
         hidden: { opacity: 0, y: 20 },
         visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 100 } },
         exit: { opacity: 0, y: -10, transition: { duration: 0.2 } }

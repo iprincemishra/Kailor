@@ -1,11 +1,11 @@
 "use client"
-import { motion } from "framer-motion"
+import { motion, Variants } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
 import Image from "next/image"
 
 export default function Hero() {
 
-    const containerVariants = {
+    const containerVariants: Variants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,
@@ -16,7 +16,7 @@ export default function Hero() {
         }
     }
 
-    const fadeUpVariants = {
+    const fadeUpVariants: Variants = {
         hidden: { opacity: 0, y: 25 },
         visible: {
             opacity: 1,
@@ -29,7 +29,7 @@ export default function Hero() {
         }
     }
 
-    const visualVariants = {
+    const visualVariants: Variants = {
         hidden: { opacity: 0, scale: 0.95, x: 30 },
         visible: {
             opacity: 1,

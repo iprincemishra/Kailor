@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 import { SERVICES } from "@/constants/services";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import Divider from "../ui/divider";
 import { ArrowUpRight } from "lucide-react";
 import ServiceOrnament from "../ui/ServiceOrnament";
 
 const Services = () => {
-    const cardVariants = {
+
+    const cardVariants: Variants = {
         hidden: { opacity: 0, y: 40 },
         visible: (i: number) => ({
             opacity: 1,
